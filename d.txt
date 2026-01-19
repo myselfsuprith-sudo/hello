@@ -1,3 +1,7 @@
 git version 1
 
+<<<<<<< HEAD
 git version 3
+=======
+git version 2
+>>>>>>> 7995cd8 (the hello)
